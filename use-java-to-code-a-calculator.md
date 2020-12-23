@@ -17,6 +17,7 @@ Swing用户界面组件 JPanel和JFrame
 
 1) 文本框(JtextField) 
 
+单行文本框，输入表达式后按 ‘=’ 后显示表达式结果
 ```java
 JPanel panel = new JPanel(); 
 JTextField textField = new JTextField("Default input",20); 
