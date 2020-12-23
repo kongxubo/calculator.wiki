@@ -18,7 +18,7 @@
 
 Swing用户界面组件 JPanel和JFrame
 
-1)文本框(JtextField) 
+1) 文本框(JtextField) 
 
 ```java
 JPanel panel = new JPanel(); 
