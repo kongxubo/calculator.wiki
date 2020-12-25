@@ -4,7 +4,7 @@
 
 
 ## 1.简易计算器UI界面   
-![](https://github.com/kongxubo/KKnote/blob/calculator/calculator.png)
+![](https://github.com/kongxubo/calculator/blob/calculator/calculator%20sketching.png)
 
 包括：
 
